@@ -1,4 +1,6 @@
-[**Components**](link)  
-[**Storybook**](link)  
-`redux` [**Containers**](link)  
-[**Containers**](link) `redux`
+- [**Components**](link)
+- [**Storybook**](link)
+- `redux` [**Containers**](link)
+- `redux` [**Store**](link)
+  - [**Actions**](link)
+- [**Containers**](link) `redux`
