@@ -3,6 +3,6 @@
 - `redux` [**Containers**](link)
 - `redux` [**Store**](link)
   - [**Actions**](link)
-- [**Containers**](link) `redux`
-- [**Store**](link) `redux`
+- `redux-ssr` [**Containers**](link)
+- `redux-ssr` [**Store**](link)
   - [**Actions**](link)
