@@ -1,1 +1,1 @@
-[**Link**](link) redux
+[**Link**](link) `redux`
